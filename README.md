@@ -42,7 +42,7 @@ This project was built to practice core JavaScript concepts by developing an int
 
 Project Walkthrough Video:
 
-
+[Watch the Demo Video](https://www.linkedin.com/posts/chillarigedeepak_javascript-frontenddevelopment-webdevelopment-ugcPost-7469445973006565376-8bgN/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFc16HsBFFTsuEMEv2MGcSf-AsoCybDkQjU)
 
 ## Future Improvements
 
